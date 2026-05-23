@@ -1,0 +1,52 @@
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.tecla {
+  width: clamp(30px, 6vw, 40px);
+  height: clamp(34px, 6vw, 44px);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.12s, border-color 0.12s, transform 0.1s, color 0.12s, opacity 0.15s;
+  letter-spacing: 0.03em;
+}
+
+.tecla:hover:not(:disabled) {
+  background: var(--bg-hover);
+  border-color: var(--border-bright);
+  transform: translateY(-2px);
+}
+
+.tecla:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.tecla:disabled {
+  cursor: default;
+  opacity: 0.35;
+}
+
+.certa {
+  background: var(--accent-bg) !important;
+  border-color: var(--accent-dim) !important;
+  color: var(--accent) !important;
+  opacity: 1 !important;
+}
+
+.errada {
+  background: var(--red-bg) !important;
+  border-color: var(--red) !important;
+  color: var(--red) !important;
+  opacity: 0.7 !important;
+}

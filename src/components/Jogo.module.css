@@ -1,0 +1,160 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 1.5rem 2rem;
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.btnVoltar {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.btnVoltar:hover { color: var(--text); border-color: var(--border-bright); }
+
+.nivelBadge {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 20px;
+  border: 1px solid transparent;
+}
+
+.facil   { background: var(--accent-bg); color: var(--accent); border-color: var(--accent-dim); }
+.medio   { background: var(--amber-bg);  color: var(--amber);  border-color: var(--amber); }
+.dificil { background: var(--red-bg);    color: var(--red);    border-color: var(--red); }
+
+.main {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 2rem;
+  flex: 1;
+  align-items: start;
+}
+
+/* Coluna esquerda */
+.esquerda {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.forcaWrap {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1rem;
+  width: 100%;
+}
+
+.vidasRow {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.vida {
+  font-size: 1.1rem;
+  transition: opacity 0.3s;
+}
+
+.erradasWrap {
+  background: var(--red-bg);
+  border: 1px solid var(--red);
+  border-radius: var(--radius);
+  padding: 0.6rem 0.9rem;
+  width: 100%;
+  text-align: center;
+}
+
+.erradasLabel {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--red);
+  margin-bottom: 4px;
+}
+
+.erradasLetras {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: center;
+}
+
+.letraErrada {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--red);
+  font-weight: 500;
+}
+
+/* Coluna direita */
+.direita {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.dicaBox {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.dicaLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  flex-shrink: 0;
+}
+
+.dicaTexto {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Responsive */
+@media (max-width: 580px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+
+  .esquerda {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .forcaWrap {
+    max-width: 180px;
+  }
+}
